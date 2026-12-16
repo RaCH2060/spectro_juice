@@ -2,4 +2,4 @@
 A spectrophotometer to analyse juice
 
 
-If optical elements need to be modified, a customisation section can be found within 'docs'.
+It can determine the type of juice and its concentration.
